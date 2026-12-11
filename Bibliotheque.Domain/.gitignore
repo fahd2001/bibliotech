@@ -1,0 +1,17 @@
+﻿# Visual Studio files
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Node files
+node_modules/
+.env
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
