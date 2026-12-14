@@ -1,4 +1,4 @@
-# BiblioTech — Logiciel de gestion de bibliothèque
+# BiblioTech : Logiciel de gestion de bibliothèque
 
 Application de bureau qui centralise la gestion d'une bibliothèque de quartier : usagers, inventaire, emprunts et retards, activités communautaires et statistiques.
 
@@ -7,7 +7,7 @@ Application de bureau qui centralise la gestion d'une bibliothèque de quartier 
 ![EF Core](https://img.shields.io/badge/EF%20Core-8-512BD4)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-LocalDB-CC2927?logo=microsoftsqlserver&logoColor=white)
 
-> Projet d'équipe (Fahd Mammou, Hicham El Mallouki, Youssef Bssat) — cours de programmation avancée de bases de données, hiver 2026.
+> Projet d'équipe (Fahd Mammou, Hicham El Mallouki, Youssef Bssat), cours de programmation avancée de bases de données, hiver 2026.
 > Dépôt d'origine : [paco775/TP3-Bibliotheque](https://github.com/paco775/TP3-Bibliotheque)
 
 ## Fonctionnalités
